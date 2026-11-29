@@ -5,9 +5,9 @@
   "venueName": "The Corner Sauna",
   "dateRange": {
     "from": "2026-03-06T07:00:00.000Z",
-    "to": "2026-12-09T07:00:00.000Z"
+    "to": "2026-12-13T07:00:00.000Z"
   },
-  "cachedAt": "2026-11-29T06:46:36.517Z",
+  "cachedAt": "2026-11-29T07:01:40.233Z",
   "sessions": [
     {
       "id": "acuity-71669392-11172572-2026-03-06T18:00:00+1100",
@@ -11858,6 +11858,18 @@
       "sessionName": "Silent Sauna",
       "startsAt": "2026-12-09T07:00:00.000Z",
       "endsAt": "2026-12-09T08:00:00.000Z",
+      "durationMinutes": 60,
+      "capacity": 8,
+      "ticketsSold": 0,
+      "fixedTicketPrice": 40,
+      "location": "",
+      "inPerson": true
+    },
+    {
+      "id": "acuity-86988395-13261360-2026-12-13T18:00:00+1100",
+      "sessionName": "Silent Sauna",
+      "startsAt": "2026-12-13T07:00:00.000Z",
+      "endsAt": "2026-12-13T08:00:00.000Z",
       "durationMinutes": 60,
       "capacity": 8,
       "ticketsSold": 0,
