@@ -7,7 +7,7 @@
     "from": "2026-08-14T07:00:00.000Z",
     "to": "2026-12-04T10:00:00.000Z"
   },
-  "cachedAt": "2026-12-02T02:17:20.428Z",
+  "cachedAt": "2026-12-02T02:32:22.731Z",
   "sessions": [
     {
       "id": "navia-1-2026-08-14T07:00:00.000Z",
@@ -36696,21 +36696,14 @@
       "endsAt": "2026-12-02T03:00:00.000Z",
       "durationMinutes": 60,
       "capacity": 32,
-      "ticketsSold": 3,
+      "ticketsSold": 5,
       "fixedTicketPrice": 0,
       "location": "Prahran",
       "inPerson": true,
       "soldSource": "reported",
       "measure": "seats",
       "capacitySource": "derived-grid",
-      "confidence": "medium",
-      "supersededSold": {
-        "ticketsSold": 5,
-        "source": "slot-feed",
-        "reason": "cancelled-after-reading",
-        "note": "We recorded 5 before the sitting started and Navia now has 3. Treated as bookings cancelled after our reading. Navia's figure is used, decided 2026-09-13. Our count is kept here so that can be revisited.",
-        "decidedOn": "2026-09-13"
-      }
+      "confidence": "medium"
     },
     {
       "id": "navia-2-2026-12-02T03:00:00.000Z",
