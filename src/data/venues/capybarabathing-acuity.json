@@ -7,7 +7,7 @@
     "from": "2026-09-26T00:45:00.000Z",
     "to": "2026-12-20T08:15:00.000Z"
   },
-  "cachedAt": "2026-12-06T03:01:56.096Z",
+  "cachedAt": "2026-12-06T03:17:11.450Z",
   "sessions": [
     {
       "id": "acuity-57414776-9539301-2026-09-26T10:45:00+10:00",
@@ -20728,7 +20728,7 @@
       "endsAt": "2026-12-06T08:00:00.000Z",
       "durationMinutes": 90,
       "capacity": 5,
-      "ticketsSold": 2,
+      "ticketsSold": 3,
       "fixedTicketPrice": 70,
       "location": "",
       "inPerson": true
@@ -21844,7 +21844,7 @@
       "endsAt": "2026-12-10T09:00:00.000Z",
       "durationMinutes": 90,
       "capacity": 5,
-      "ticketsSold": 0,
+      "ticketsSold": 5,
       "fixedTicketPrice": 70,
       "location": "",
       "inPerson": true
