@@ -7,7 +7,7 @@
     "from": "2026-09-26T00:45:00.000Z",
     "to": "2027-01-16T01:15:00.000Z"
   },
-  "cachedAt": "2026-12-07T21:17:19.802Z",
+  "cachedAt": "2026-12-07T21:31:40.401Z",
   "sessions": [
     {
       "id": "acuity-57414776-9539301-2026-09-26T10:45:00+10:00",
@@ -21305,6 +21305,18 @@
       "durationMinutes": 90,
       "capacity": 5,
       "ticketsSold": 5,
+      "fixedTicketPrice": 70,
+      "location": "",
+      "inPerson": true
+    },
+    {
+      "id": "acuity-57414776-9539301-2026-12-08T18:00:00+11:00",
+      "sessionName": "Bathing (Peak)",
+      "startsAt": "2026-12-08T07:00:00.000Z",
+      "endsAt": "2026-12-08T08:30:00.000Z",
+      "durationMinutes": 90,
+      "capacity": 5,
+      "ticketsSold": 0,
       "fixedTicketPrice": 70,
       "location": "",
       "inPerson": true
