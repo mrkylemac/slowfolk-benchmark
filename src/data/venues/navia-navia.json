@@ -7,7 +7,7 @@
     "from": "2026-08-14T07:00:00.000Z",
     "to": "2027-01-14T10:00:00.000Z"
   },
-  "cachedAt": "2026-12-11T03:17:20.680Z",
+  "cachedAt": "2026-12-11T03:32:18.710Z",
   "sessions": [
     {
       "id": "navia-1-2026-08-14T07:00:00.000Z",
@@ -129485,6 +129485,23 @@
       "confidence": "low"
     },
     {
+      "id": "navia-2-2026-12-08T03:45:00.000Z",
+      "sessionName": "Bathing",
+      "startsAt": "2026-12-08T03:45:00.000Z",
+      "endsAt": "2026-12-08T04:45:00.000Z",
+      "durationMinutes": 60,
+      "capacity": 0,
+      "ticketsSold": 0,
+      "fixedTicketPrice": 0,
+      "location": "Prahran",
+      "inPerson": true,
+      "utilisationKnown": false,
+      "capacitySource": "unknown",
+      "soldSource": "unknown",
+      "measure": "seats",
+      "confidence": "low"
+    },
+    {
       "id": "navia-1-2026-12-08T04:00:00.000Z",
       "sessionName": "Bathing",
       "startsAt": "2026-12-08T04:00:00.000Z",
@@ -130490,7 +130507,7 @@
       "endsAt": "2026-12-11T04:00:00.000Z",
       "durationMinutes": 60,
       "capacity": 32,
-      "ticketsSold": 6,
+      "ticketsSold": 7,
       "fixedTicketPrice": 0,
       "location": "Prahran",
       "inPerson": true,
@@ -131132,7 +131149,7 @@
       "endsAt": "2026-12-13T01:00:00.000Z",
       "durationMinutes": 60,
       "capacity": 32,
-      "ticketsSold": 0,
+      "ticketsSold": 2,
       "fixedTicketPrice": 0,
       "location": "Prahran",
       "inPerson": true,
@@ -131180,7 +131197,7 @@
       "endsAt": "2026-12-13T03:00:00.000Z",
       "durationMinutes": 60,
       "capacity": 32,
-      "ticketsSold": 0,
+      "ticketsSold": 1,
       "fixedTicketPrice": 0,
       "location": "Prahran",
       "inPerson": true,
