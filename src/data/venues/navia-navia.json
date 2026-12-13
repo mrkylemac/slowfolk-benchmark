@@ -7,7 +7,7 @@
     "from": "2026-08-14T07:00:00.000Z",
     "to": "2027-01-16T10:00:00.000Z"
   },
-  "cachedAt": "2026-12-13T04:47:29.805Z",
+  "cachedAt": "2026-12-13T05:02:03.603Z",
   "sessions": [
     {
       "id": "navia-1-2026-08-14T07:00:00.000Z",
@@ -132368,6 +132368,23 @@
       "confidence": "medium"
     },
     {
+      "id": "navia-2-2026-12-10T05:15:00.000Z",
+      "sessionName": "Bathing",
+      "startsAt": "2026-12-10T05:15:00.000Z",
+      "endsAt": "2026-12-10T06:15:00.000Z",
+      "durationMinutes": 60,
+      "capacity": 0,
+      "ticketsSold": 0,
+      "fixedTicketPrice": 0,
+      "location": "Prahran",
+      "inPerson": true,
+      "utilisationKnown": false,
+      "capacitySource": "unknown",
+      "soldSource": "unknown",
+      "measure": "seats",
+      "confidence": "low"
+    },
+    {
       "id": "navia-1-2026-12-10T06:00:00.000Z",
       "sessionName": "Bathing",
       "startsAt": "2026-12-10T06:00:00.000Z",
@@ -133408,7 +133425,7 @@
       "endsAt": "2026-12-13T06:00:00.000Z",
       "durationMinutes": 60,
       "capacity": 32,
-      "ticketsSold": 6,
+      "ticketsSold": 8,
       "fixedTicketPrice": 0,
       "location": "Prahran",
       "inPerson": true,
@@ -133456,7 +133473,7 @@
       "endsAt": "2026-12-13T08:00:00.000Z",
       "durationMinutes": 60,
       "capacity": 32,
-      "ticketsSold": 4,
+      "ticketsSold": 5,
       "fixedTicketPrice": 0,
       "location": "Prahran",
       "inPerson": true,
@@ -134156,22 +134173,6 @@
       "soldSource": "unknown",
       "measure": "seats",
       "confidence": "low"
-    },
-    {
-      "id": "navia-2-2026-12-16T05:00:00.000Z",
-      "sessionName": "Bathing",
-      "startsAt": "2026-12-16T05:00:00.000Z",
-      "endsAt": "2026-12-16T06:00:00.000Z",
-      "durationMinutes": 60,
-      "capacity": 32,
-      "ticketsSold": 0,
-      "fixedTicketPrice": 0,
-      "location": "Prahran",
-      "inPerson": true,
-      "capacitySource": "derived-grid",
-      "soldSource": "derived-grid",
-      "measure": "seats",
-      "confidence": "medium"
     },
     {
       "id": "navia-1-2026-12-16T06:00:00.000Z",
