@@ -27,6 +27,7 @@ describe('hidden venues', () => {
     expect(listed).toContain('59636');
     expect(listed).toContain('innerstudio');
     expect(listed).toContain('284871');
+    expect(listed).toContain('52802');
     expect(listed).not.toContain('41167');
   });
 });

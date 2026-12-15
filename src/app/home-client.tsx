@@ -16,7 +16,7 @@ function withConfiguredImages(logoMap: Record<string, string>): Record<string, s
   return logoMap;
 }
 
-const FEATURED_IDS = ['innerstudio', '59636', '49448', 'alchemysaunas', 'navia', '41275', '284871'];
+const FEATURED_IDS = ['innerstudio', '59636', '49448', 'alchemysaunas', 'navia', '41275', '284871', '52802'];
 
 export function HomeClient() {
   const router = useRouter();
