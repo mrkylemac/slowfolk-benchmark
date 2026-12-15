@@ -201,7 +201,7 @@ export const VENUES: VenueConfig[] = [
   // report has forward bookings only until the first sessions run. Each
   // 75-minute session is its own Momence session with 4 places, starting every
   // 30 minutes, so two or three overlap at any time (as with Sink).
-  { id: '52802', name: 'Slow Folk', platform: 'momence', location: 'Melbourne', timezone: 'Australia/Melbourne' },
+  { id: '52802', name: 'Slow Folk', platform: 'momence', location: 'Brunswick', timezone: 'Australia/Melbourne' },
   { id: 'thecornersauna', name: 'The Corner Sauna', platform: 'acuity', location: 'Apollo Bay', timezone: 'Australia/Sydney' },
   {
     id: 'capybarabathing', name: 'Capybara Bathing', platform: 'acuity', location: 'Surry Hills', timezone: 'Australia/Sydney',
