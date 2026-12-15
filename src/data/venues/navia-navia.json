@@ -7,7 +7,7 @@
     "from": "2026-08-14T07:00:00.000Z",
     "to": "2027-01-18T10:00:00.000Z"
   },
-  "cachedAt": "2026-12-15T07:47:38.017Z",
+  "cachedAt": "2026-12-15T08:02:05.462Z",
   "sessions": [
     {
       "id": "navia-1-2026-08-14T07:00:00.000Z",
@@ -135440,6 +135440,40 @@
       "confidence": "medium"
     },
     {
+      "id": "navia-1-2026-12-12T08:15:00.000Z",
+      "sessionName": "Bathing",
+      "startsAt": "2026-12-12T08:15:00.000Z",
+      "endsAt": "2026-12-12T10:15:00.000Z",
+      "durationMinutes": 120,
+      "capacity": 0,
+      "ticketsSold": 0,
+      "fixedTicketPrice": 80,
+      "location": "Byron Bay",
+      "inPerson": true,
+      "utilisationKnown": false,
+      "capacitySource": "unknown",
+      "soldSource": "unknown",
+      "measure": "seats",
+      "confidence": "low"
+    },
+    {
+      "id": "navia-2-2026-12-12T08:15:00.000Z",
+      "sessionName": "Bathing",
+      "startsAt": "2026-12-12T08:15:00.000Z",
+      "endsAt": "2026-12-12T09:15:00.000Z",
+      "durationMinutes": 60,
+      "capacity": 0,
+      "ticketsSold": 0,
+      "fixedTicketPrice": 0,
+      "location": "Prahran",
+      "inPerson": true,
+      "utilisationKnown": false,
+      "capacitySource": "unknown",
+      "soldSource": "unknown",
+      "measure": "seats",
+      "confidence": "low"
+    },
+    {
       "id": "navia-2-2026-12-12T09:00:00.000Z",
       "sessionName": "Bathing",
       "startsAt": "2026-12-12T09:00:00.000Z",
@@ -137088,7 +137122,7 @@
       "endsAt": "2026-12-17T09:00:00.000Z",
       "durationMinutes": 60,
       "capacity": 32,
-      "ticketsSold": 6,
+      "ticketsSold": 8,
       "fixedTicketPrice": 0,
       "location": "Prahran",
       "inPerson": true,
@@ -137129,38 +137163,6 @@
       "soldSource": "unknown",
       "measure": "seats",
       "confidence": "low"
-    },
-    {
-      "id": "navia-1-2026-12-18T08:00:00.000Z",
-      "sessionName": "Bathing",
-      "startsAt": "2026-12-18T08:00:00.000Z",
-      "endsAt": "2026-12-18T10:00:00.000Z",
-      "durationMinutes": 120,
-      "capacity": 16,
-      "ticketsSold": 0,
-      "fixedTicketPrice": 80,
-      "location": "Byron Bay",
-      "inPerson": true,
-      "capacitySource": "derived-grid",
-      "soldSource": "derived-grid",
-      "measure": "seats",
-      "confidence": "medium"
-    },
-    {
-      "id": "navia-2-2026-12-18T08:00:00.000Z",
-      "sessionName": "Bathing",
-      "startsAt": "2026-12-18T08:00:00.000Z",
-      "endsAt": "2026-12-18T09:00:00.000Z",
-      "durationMinutes": 60,
-      "capacity": 32,
-      "ticketsSold": 2,
-      "fixedTicketPrice": 0,
-      "location": "Prahran",
-      "inPerson": true,
-      "capacitySource": "derived-grid",
-      "soldSource": "derived-grid",
-      "measure": "seats",
-      "confidence": "medium"
     },
     {
       "id": "navia-2-2026-12-18T09:00:00.000Z",
