@@ -7,7 +7,7 @@
     "from": "2026-08-14T07:00:00.000Z",
     "to": "2026-12-20T10:00:00.000Z"
   },
-  "cachedAt": "2026-12-17T21:46:49.575Z",
+  "cachedAt": "2026-12-17T22:02:20.539Z",
   "sessions": [
     {
       "id": "navia-1-2026-08-14T07:00:00.000Z",
@@ -42192,7 +42192,14 @@
       "soldSource": "reported",
       "measure": "seats",
       "capacitySource": "derived-grid",
-      "confidence": "medium"
+      "confidence": "medium",
+      "supersededSold": {
+        "ticketsSold": 2,
+        "source": "slot-feed",
+        "reason": "no-supporting-reading",
+        "note": "We recorded 2 and Navia has 1, and no reading before start supports our figure, so where it came from cannot be checked. Navia's figure is used, decided 2026-09-13. Our count is kept here so that can be revisited.",
+        "decidedOn": "2026-09-13"
+      }
     },
     {
       "id": "navia-2-2026-12-17T23:00:00.000Z",
