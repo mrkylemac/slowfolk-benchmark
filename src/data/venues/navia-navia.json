@@ -7,7 +7,7 @@
     "from": "2026-08-14T07:00:00.000Z",
     "to": "2027-01-24T10:00:00.000Z"
   },
-  "cachedAt": "2026-12-21T04:47:11.302Z",
+  "cachedAt": "2026-12-21T05:01:59.206Z",
   "sessions": [
     {
       "id": "navia-1-2026-08-14T07:00:00.000Z",
@@ -143134,6 +143134,23 @@
       "confidence": "medium"
     },
     {
+      "id": "navia-2-2026-12-18T05:15:00.000Z",
+      "sessionName": "Bathing",
+      "startsAt": "2026-12-18T05:15:00.000Z",
+      "endsAt": "2026-12-18T06:15:00.000Z",
+      "durationMinutes": 60,
+      "capacity": 0,
+      "ticketsSold": 0,
+      "fixedTicketPrice": 0,
+      "location": "Prahran",
+      "inPerson": true,
+      "utilisationKnown": false,
+      "capacitySource": "unknown",
+      "soldSource": "unknown",
+      "measure": "seats",
+      "confidence": "low"
+    },
+    {
       "id": "navia-1-2026-12-18T06:00:00.000Z",
       "sessionName": "Bathing",
       "startsAt": "2026-12-18T06:00:00.000Z",
@@ -144203,7 +144220,7 @@
       "endsAt": "2026-12-21T08:00:00.000Z",
       "durationMinutes": 120,
       "capacity": 16,
-      "ticketsSold": 10,
+      "ticketsSold": 11,
       "fixedTicketPrice": 80,
       "location": "Byron Bay",
       "inPerson": true,
@@ -144348,7 +144365,7 @@
       "endsAt": "2026-12-21T23:00:00.000Z",
       "durationMinutes": 60,
       "capacity": 32,
-      "ticketsSold": 6,
+      "ticketsSold": 4,
       "fixedTicketPrice": 0,
       "location": "Prahran",
       "inPerson": true,
@@ -144524,7 +144541,7 @@
       "endsAt": "2026-12-22T08:00:00.000Z",
       "durationMinutes": 120,
       "capacity": 16,
-      "ticketsSold": 3,
+      "ticketsSold": 5,
       "fixedTicketPrice": 80,
       "location": "Byron Bay",
       "inPerson": true,
@@ -144950,23 +144967,6 @@
       "soldSource": "unknown",
       "measure": "seats",
       "confidence": "low"
-    },
-    {
-      "id": "navia-2-2026-12-24T05:00:00.000Z",
-      "sessionName": "Bathing",
-      "startsAt": "2026-12-24T05:00:00.000Z",
-      "endsAt": "2026-12-24T06:00:00.000Z",
-      "durationMinutes": 60,
-      "capacity": 0,
-      "ticketsSold": 0,
-      "fixedTicketPrice": 0,
-      "location": "Prahran",
-      "inPerson": true,
-      "isCancelled": true,
-      "capacitySource": "derived-grid",
-      "soldSource": "derived-grid",
-      "measure": "seats",
-      "confidence": "medium"
     },
     {
       "id": "navia-1-2026-12-24T06:00:00.000Z",
