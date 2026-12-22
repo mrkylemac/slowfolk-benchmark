@@ -7,7 +7,7 @@
     "from": "2026-08-14T07:00:00.000Z",
     "to": "2026-12-25T08:00:00.000Z"
   },
-  "cachedAt": "2026-12-22T21:16:56.160Z",
+  "cachedAt": "2026-12-22T21:31:48.926Z",
   "sessions": [
     {
       "id": "navia-1-2026-08-14T07:00:00.000Z",
@@ -43957,14 +43957,21 @@
       "endsAt": "2026-12-22T22:00:00.000Z",
       "durationMinutes": 60,
       "capacity": 32,
-      "ticketsSold": 3,
+      "ticketsSold": 2,
       "fixedTicketPrice": 0,
       "location": "Prahran",
       "inPerson": true,
       "soldSource": "reported",
       "measure": "seats",
       "capacitySource": "derived-grid",
-      "confidence": "medium"
+      "confidence": "medium",
+      "supersededSold": {
+        "ticketsSold": 3,
+        "source": "slot-feed",
+        "reason": "no-supporting-reading",
+        "note": "We recorded 3 and Navia has 2, and no reading before start supports our figure, so where it came from cannot be checked. Navia's figure is used, decided 2026-09-13. Our count is kept here so that can be revisited.",
+        "decidedOn": "2026-09-13"
+      }
     },
     {
       "id": "navia-1-2026-12-22T22:00:00.000Z",
@@ -43973,7 +43980,7 @@
       "endsAt": "2026-12-23T00:00:00.000Z",
       "durationMinutes": 120,
       "capacity": 16,
-      "ticketsSold": 4,
+      "ticketsSold": 6,
       "fixedTicketPrice": 80,
       "location": "Byron Bay",
       "inPerson": true,
@@ -43989,7 +43996,7 @@
       "endsAt": "2026-12-22T23:00:00.000Z",
       "durationMinutes": 60,
       "capacity": 32,
-      "ticketsSold": 5,
+      "ticketsSold": 6,
       "fixedTicketPrice": 0,
       "location": "Prahran",
       "inPerson": true,
@@ -44005,7 +44012,7 @@
       "endsAt": "2026-12-23T00:00:00.000Z",
       "durationMinutes": 60,
       "capacity": 32,
-      "ticketsSold": 20,
+      "ticketsSold": 21,
       "fixedTicketPrice": 0,
       "location": "Prahran",
       "inPerson": true,
