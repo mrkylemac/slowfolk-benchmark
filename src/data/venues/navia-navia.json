@@ -7,7 +7,7 @@
     "from": "2026-08-14T07:00:00.000Z",
     "to": "2027-01-27T10:00:00.000Z"
   },
-  "cachedAt": "2026-12-23T23:32:19.276Z",
+  "cachedAt": "2026-12-23T23:47:30.427Z",
   "sessions": [
     {
       "id": "navia-1-2026-08-14T07:00:00.000Z",
@@ -147927,7 +147927,7 @@
       "endsAt": "2026-12-24T03:00:00.000Z",
       "durationMinutes": 60,
       "capacity": 32,
-      "ticketsSold": 4,
+      "ticketsSold": 5,
       "fixedTicketPrice": 0,
       "location": "Prahran",
       "inPerson": true,
