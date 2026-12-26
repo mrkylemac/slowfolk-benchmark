@@ -1,5 +1,5 @@
 {
-  "refreshedAt": "2026-12-26T05:32:30.599Z",
+  "refreshedAt": "2026-12-26T05:47:17.378Z",
   "entries": {
     "1|2026-12-23T06:00:00.000Z": {
       "locationId": 1,
@@ -44,17 +44,6 @@
       "occupancyLevel": "filling",
       "serviceOptionId": 1,
       "observedAt": "2026-12-23T06:32:25.105Z"
-    },
-    "2|2026-12-23T05:45:00.000Z": {
-      "locationId": 2,
-      "startTime": "2026-12-23T05:45:00.000Z",
-      "endTime": "2026-12-23T06:45:00.000Z",
-      "maxCapacity": 8,
-      "availableCapacity": 8,
-      "isBookable": true,
-      "occupancyLevel": "available",
-      "serviceOptionId": 9,
-      "observedAt": "2026-12-23T05:32:29.976Z"
     },
     "2|2026-12-23T06:00:00.000Z": {
       "locationId": 2,
@@ -1671,7 +1660,7 @@
       "isBookable": false,
       "occupancyLevel": "available",
       "serviceOptionId": 1,
-      "observedAt": "2026-12-26T05:32:30.599Z"
+      "observedAt": "2026-12-26T05:47:17.378Z"
     },
     "1|2026-12-26T06:15:00.000Z": {
       "locationId": 1,
@@ -1682,7 +1671,7 @@
       "isBookable": false,
       "occupancyLevel": "available",
       "serviceOptionId": 1,
-      "observedAt": "2026-12-26T05:32:30.599Z"
+      "observedAt": "2026-12-26T05:47:17.378Z"
     },
     "1|2026-12-26T06:30:00.000Z": {
       "locationId": 1,
@@ -1693,7 +1682,7 @@
       "isBookable": false,
       "occupancyLevel": "available",
       "serviceOptionId": 1,
-      "observedAt": "2026-12-26T05:32:30.599Z"
+      "observedAt": "2026-12-26T05:47:17.378Z"
     },
     "1|2026-12-26T06:45:00.000Z": {
       "locationId": 1,
@@ -1704,7 +1693,7 @@
       "isBookable": false,
       "occupancyLevel": "available",
       "serviceOptionId": 1,
-      "observedAt": "2026-12-26T05:32:30.599Z"
+      "observedAt": "2026-12-26T05:47:17.378Z"
     },
     "1|2026-12-26T08:00:00.000Z": {
       "locationId": 1,
@@ -1715,7 +1704,7 @@
       "isBookable": false,
       "occupancyLevel": "available",
       "serviceOptionId": 1,
-      "observedAt": "2026-12-26T05:32:30.599Z"
+      "observedAt": "2026-12-26T05:47:17.378Z"
     },
     "1|2026-12-26T08:15:00.000Z": {
       "locationId": 1,
@@ -1726,7 +1715,7 @@
       "isBookable": false,
       "occupancyLevel": "available",
       "serviceOptionId": 1,
-      "observedAt": "2026-12-26T05:32:30.599Z"
+      "observedAt": "2026-12-26T05:47:17.378Z"
     },
     "1|2026-12-26T08:30:00.000Z": {
       "locationId": 1,
@@ -1737,7 +1726,7 @@
       "isBookable": false,
       "occupancyLevel": "available",
       "serviceOptionId": 1,
-      "observedAt": "2026-12-26T05:32:30.599Z"
+      "observedAt": "2026-12-26T05:47:17.378Z"
     },
     "1|2026-12-26T08:45:00.000Z": {
       "locationId": 1,
@@ -1748,7 +1737,7 @@
       "isBookable": false,
       "occupancyLevel": "available",
       "serviceOptionId": 1,
-      "observedAt": "2026-12-26T05:32:30.599Z"
+      "observedAt": "2026-12-26T05:47:17.378Z"
     },
     "1|2026-12-26T20:00:00.000Z": {
       "locationId": 1,
@@ -1759,7 +1748,7 @@
       "isBookable": true,
       "occupancyLevel": "available",
       "serviceOptionId": 1,
-      "observedAt": "2026-12-26T05:32:30.599Z"
+      "observedAt": "2026-12-26T05:47:17.378Z"
     },
     "1|2026-12-26T20:15:00.000Z": {
       "locationId": 1,
@@ -1770,7 +1759,7 @@
       "isBookable": true,
       "occupancyLevel": "available",
       "serviceOptionId": 1,
-      "observedAt": "2026-12-26T05:32:30.599Z"
+      "observedAt": "2026-12-26T05:47:17.378Z"
     },
     "1|2026-12-26T20:30:00.000Z": {
       "locationId": 1,
@@ -1781,18 +1770,18 @@
       "isBookable": true,
       "occupancyLevel": "available",
       "serviceOptionId": 1,
-      "observedAt": "2026-12-26T05:32:30.599Z"
+      "observedAt": "2026-12-26T05:47:17.378Z"
     },
     "1|2026-12-26T20:45:00.000Z": {
       "locationId": 1,
       "startTime": "2026-12-26T20:45:00.000Z",
       "endTime": "2026-12-26T22:45:00.000Z",
       "maxCapacity": 4,
-      "availableCapacity": 4,
+      "availableCapacity": 2,
       "isBookable": true,
       "occupancyLevel": "available",
       "serviceOptionId": 1,
-      "observedAt": "2026-12-26T05:32:30.599Z"
+      "observedAt": "2026-12-26T05:47:17.378Z"
     },
     "1|2026-12-26T22:00:00.000Z": {
       "locationId": 1,
@@ -1803,7 +1792,7 @@
       "isBookable": true,
       "occupancyLevel": "available",
       "serviceOptionId": 1,
-      "observedAt": "2026-12-26T05:32:30.599Z"
+      "observedAt": "2026-12-26T05:47:17.378Z"
     },
     "1|2026-12-26T22:15:00.000Z": {
       "locationId": 1,
@@ -1814,7 +1803,7 @@
       "isBookable": false,
       "occupancyLevel": "full",
       "serviceOptionId": 1,
-      "observedAt": "2026-12-26T05:32:30.599Z"
+      "observedAt": "2026-12-26T05:47:17.378Z"
     },
     "1|2026-12-26T22:30:00.000Z": {
       "locationId": 1,
@@ -1825,7 +1814,7 @@
       "isBookable": true,
       "occupancyLevel": "filling",
       "serviceOptionId": 1,
-      "observedAt": "2026-12-26T05:32:30.599Z"
+      "observedAt": "2026-12-26T05:47:17.378Z"
     },
     "1|2026-12-26T22:45:00.000Z": {
       "locationId": 1,
@@ -1836,7 +1825,7 @@
       "isBookable": false,
       "occupancyLevel": "full",
       "serviceOptionId": 1,
-      "observedAt": "2026-12-26T05:32:30.599Z"
+      "observedAt": "2026-12-26T05:47:17.378Z"
     },
     "1|2026-12-27T00:00:00.000Z": {
       "locationId": 1,
@@ -1847,7 +1836,7 @@
       "isBookable": false,
       "occupancyLevel": "full",
       "serviceOptionId": 1,
-      "observedAt": "2026-12-26T05:32:30.599Z"
+      "observedAt": "2026-12-26T05:47:17.378Z"
     },
     "1|2026-12-27T00:15:00.000Z": {
       "locationId": 1,
@@ -1858,7 +1847,7 @@
       "isBookable": true,
       "occupancyLevel": "filling",
       "serviceOptionId": 1,
-      "observedAt": "2026-12-26T05:32:30.599Z"
+      "observedAt": "2026-12-26T05:47:17.378Z"
     },
     "1|2026-12-27T00:30:00.000Z": {
       "locationId": 1,
@@ -1869,7 +1858,7 @@
       "isBookable": false,
       "occupancyLevel": "full",
       "serviceOptionId": 1,
-      "observedAt": "2026-12-26T05:32:30.599Z"
+      "observedAt": "2026-12-26T05:47:17.378Z"
     },
     "1|2026-12-27T00:45:00.000Z": {
       "locationId": 1,
@@ -1880,7 +1869,7 @@
       "isBookable": false,
       "occupancyLevel": "full",
       "serviceOptionId": 1,
-      "observedAt": "2026-12-26T05:32:30.599Z"
+      "observedAt": "2026-12-26T05:47:17.378Z"
     },
     "1|2026-12-27T02:00:00.000Z": {
       "locationId": 1,
@@ -1891,7 +1880,7 @@
       "isBookable": true,
       "occupancyLevel": "filling",
       "serviceOptionId": 1,
-      "observedAt": "2026-12-26T05:32:30.599Z"
+      "observedAt": "2026-12-26T05:47:17.378Z"
     },
     "1|2026-12-27T02:15:00.000Z": {
       "locationId": 1,
@@ -1902,7 +1891,7 @@
       "isBookable": true,
       "occupancyLevel": "filling",
       "serviceOptionId": 1,
-      "observedAt": "2026-12-26T05:32:30.599Z"
+      "observedAt": "2026-12-26T05:47:17.378Z"
     },
     "1|2026-12-27T02:30:00.000Z": {
       "locationId": 1,
@@ -1913,7 +1902,7 @@
       "isBookable": false,
       "occupancyLevel": "full",
       "serviceOptionId": 1,
-      "observedAt": "2026-12-26T05:32:30.599Z"
+      "observedAt": "2026-12-26T05:47:17.378Z"
     },
     "1|2026-12-27T02:45:00.000Z": {
       "locationId": 1,
@@ -1924,7 +1913,7 @@
       "isBookable": true,
       "occupancyLevel": "filling",
       "serviceOptionId": 1,
-      "observedAt": "2026-12-26T05:32:30.599Z"
+      "observedAt": "2026-12-26T05:47:17.378Z"
     },
     "1|2026-12-27T04:00:00.000Z": {
       "locationId": 1,
@@ -1935,7 +1924,7 @@
       "isBookable": true,
       "occupancyLevel": "available",
       "serviceOptionId": 1,
-      "observedAt": "2026-12-26T05:32:30.599Z"
+      "observedAt": "2026-12-26T05:47:17.378Z"
     },
     "1|2026-12-27T04:15:00.000Z": {
       "locationId": 1,
@@ -1946,7 +1935,7 @@
       "isBookable": true,
       "occupancyLevel": "available",
       "serviceOptionId": 1,
-      "observedAt": "2026-12-26T05:32:30.599Z"
+      "observedAt": "2026-12-26T05:47:17.378Z"
     },
     "1|2026-12-27T04:30:00.000Z": {
       "locationId": 1,
@@ -1957,7 +1946,7 @@
       "isBookable": true,
       "occupancyLevel": "available",
       "serviceOptionId": 1,
-      "observedAt": "2026-12-26T05:32:30.599Z"
+      "observedAt": "2026-12-26T05:47:17.378Z"
     },
     "1|2026-12-27T04:45:00.000Z": {
       "locationId": 1,
@@ -1968,7 +1957,7 @@
       "isBookable": true,
       "occupancyLevel": "available",
       "serviceOptionId": 1,
-      "observedAt": "2026-12-26T05:32:30.599Z"
+      "observedAt": "2026-12-26T05:47:17.378Z"
     },
     "1|2026-12-27T06:00:00.000Z": {
       "locationId": 1,
@@ -1979,7 +1968,7 @@
       "isBookable": true,
       "occupancyLevel": "available",
       "serviceOptionId": 1,
-      "observedAt": "2026-12-26T05:32:30.599Z"
+      "observedAt": "2026-12-26T05:47:17.378Z"
     },
     "1|2026-12-27T06:15:00.000Z": {
       "locationId": 1,
@@ -1990,7 +1979,7 @@
       "isBookable": true,
       "occupancyLevel": "available",
       "serviceOptionId": 1,
-      "observedAt": "2026-12-26T05:32:30.599Z"
+      "observedAt": "2026-12-26T05:47:17.378Z"
     },
     "1|2026-12-27T06:30:00.000Z": {
       "locationId": 1,
@@ -2001,7 +1990,7 @@
       "isBookable": true,
       "occupancyLevel": "available",
       "serviceOptionId": 1,
-      "observedAt": "2026-12-26T05:32:30.599Z"
+      "observedAt": "2026-12-26T05:47:17.378Z"
     },
     "1|2026-12-27T06:45:00.000Z": {
       "locationId": 1,
@@ -2012,7 +2001,7 @@
       "isBookable": true,
       "occupancyLevel": "available",
       "serviceOptionId": 1,
-      "observedAt": "2026-12-26T05:32:30.599Z"
+      "observedAt": "2026-12-26T05:47:17.378Z"
     },
     "1|2026-12-27T08:00:00.000Z": {
       "locationId": 1,
@@ -2023,7 +2012,7 @@
       "isBookable": true,
       "occupancyLevel": "available",
       "serviceOptionId": 1,
-      "observedAt": "2026-12-26T05:32:30.599Z"
+      "observedAt": "2026-12-26T05:47:17.378Z"
     },
     "1|2026-12-27T08:15:00.000Z": {
       "locationId": 1,
@@ -2034,7 +2023,7 @@
       "isBookable": true,
       "occupancyLevel": "available",
       "serviceOptionId": 1,
-      "observedAt": "2026-12-26T05:32:30.599Z"
+      "observedAt": "2026-12-26T05:47:17.378Z"
     },
     "1|2026-12-27T08:30:00.000Z": {
       "locationId": 1,
@@ -2045,7 +2034,7 @@
       "isBookable": true,
       "occupancyLevel": "available",
       "serviceOptionId": 1,
-      "observedAt": "2026-12-26T05:32:30.599Z"
+      "observedAt": "2026-12-26T05:47:17.378Z"
     },
     "1|2026-12-27T08:45:00.000Z": {
       "locationId": 1,
@@ -2056,7 +2045,7 @@
       "isBookable": true,
       "occupancyLevel": "available",
       "serviceOptionId": 1,
-      "observedAt": "2026-12-26T05:32:30.599Z"
+      "observedAt": "2026-12-26T05:47:17.378Z"
     },
     "1|2026-12-27T20:00:00.000Z": {
       "locationId": 1,
@@ -2067,7 +2056,7 @@
       "isBookable": true,
       "occupancyLevel": "available",
       "serviceOptionId": 1,
-      "observedAt": "2026-12-26T05:32:30.599Z"
+      "observedAt": "2026-12-26T05:47:17.378Z"
     },
     "1|2026-12-27T20:15:00.000Z": {
       "locationId": 1,
@@ -2078,7 +2067,7 @@
       "isBookable": true,
       "occupancyLevel": "available",
       "serviceOptionId": 1,
-      "observedAt": "2026-12-26T05:32:30.599Z"
+      "observedAt": "2026-12-26T05:47:17.378Z"
     },
     "1|2026-12-27T20:30:00.000Z": {
       "locationId": 1,
@@ -2089,7 +2078,7 @@
       "isBookable": true,
       "occupancyLevel": "available",
       "serviceOptionId": 1,
-      "observedAt": "2026-12-26T05:32:30.599Z"
+      "observedAt": "2026-12-26T05:47:17.378Z"
     },
     "1|2026-12-27T20:45:00.000Z": {
       "locationId": 1,
@@ -2100,7 +2089,7 @@
       "isBookable": true,
       "occupancyLevel": "available",
       "serviceOptionId": 1,
-      "observedAt": "2026-12-26T05:32:30.599Z"
+      "observedAt": "2026-12-26T05:47:17.378Z"
     },
     "1|2026-12-27T22:00:00.000Z": {
       "locationId": 1,
@@ -2111,7 +2100,7 @@
       "isBookable": true,
       "occupancyLevel": "available",
       "serviceOptionId": 1,
-      "observedAt": "2026-12-26T05:32:30.599Z"
+      "observedAt": "2026-12-26T05:47:17.378Z"
     },
     "1|2026-12-27T22:15:00.000Z": {
       "locationId": 1,
@@ -2122,7 +2111,7 @@
       "isBookable": true,
       "occupancyLevel": "available",
       "serviceOptionId": 1,
-      "observedAt": "2026-12-26T05:32:30.599Z"
+      "observedAt": "2026-12-26T05:47:17.378Z"
     },
     "1|2026-12-27T22:30:00.000Z": {
       "locationId": 1,
@@ -2133,7 +2122,7 @@
       "isBookable": true,
       "occupancyLevel": "available",
       "serviceOptionId": 1,
-      "observedAt": "2026-12-26T05:32:30.599Z"
+      "observedAt": "2026-12-26T05:47:17.378Z"
     },
     "1|2026-12-27T22:45:00.000Z": {
       "locationId": 1,
@@ -2144,7 +2133,7 @@
       "isBookable": true,
       "occupancyLevel": "available",
       "serviceOptionId": 1,
-      "observedAt": "2026-12-26T05:32:30.599Z"
+      "observedAt": "2026-12-26T05:47:17.378Z"
     },
     "1|2026-12-28T00:00:00.000Z": {
       "locationId": 1,
@@ -2155,7 +2144,7 @@
       "isBookable": true,
       "occupancyLevel": "available",
       "serviceOptionId": 1,
-      "observedAt": "2026-12-26T05:32:30.599Z"
+      "observedAt": "2026-12-26T05:47:17.378Z"
     },
     "1|2026-12-28T00:15:00.000Z": {
       "locationId": 1,
@@ -2166,7 +2155,7 @@
       "isBookable": false,
       "occupancyLevel": "full",
       "serviceOptionId": 1,
-      "observedAt": "2026-12-26T05:32:30.599Z"
+      "observedAt": "2026-12-26T05:47:17.378Z"
     },
     "1|2026-12-28T00:30:00.000Z": {
       "locationId": 1,
@@ -2177,7 +2166,7 @@
       "isBookable": true,
       "occupancyLevel": "available",
       "serviceOptionId": 1,
-      "observedAt": "2026-12-26T05:32:30.599Z"
+      "observedAt": "2026-12-26T05:47:17.378Z"
     },
     "1|2026-12-28T00:45:00.000Z": {
       "locationId": 1,
@@ -2188,7 +2177,7 @@
       "isBookable": true,
       "occupancyLevel": "available",
       "serviceOptionId": 1,
-      "observedAt": "2026-12-26T05:32:30.599Z"
+      "observedAt": "2026-12-26T05:47:17.378Z"
     },
     "1|2026-12-28T02:00:00.000Z": {
       "locationId": 1,
@@ -2199,7 +2188,7 @@
       "isBookable": true,
       "occupancyLevel": "available",
       "serviceOptionId": 1,
-      "observedAt": "2026-12-26T05:32:30.599Z"
+      "observedAt": "2026-12-26T05:47:17.378Z"
     },
     "1|2026-12-28T02:15:00.000Z": {
       "locationId": 1,
@@ -2210,7 +2199,7 @@
       "isBookable": true,
       "occupancyLevel": "available",
       "serviceOptionId": 1,
-      "observedAt": "2026-12-26T05:32:30.599Z"
+      "observedAt": "2026-12-26T05:47:17.378Z"
     },
     "1|2026-12-28T02:30:00.000Z": {
       "locationId": 1,
@@ -2221,7 +2210,7 @@
       "isBookable": true,
       "occupancyLevel": "available",
       "serviceOptionId": 1,
-      "observedAt": "2026-12-26T05:32:30.599Z"
+      "observedAt": "2026-12-26T05:47:17.378Z"
     },
     "1|2026-12-28T02:45:00.000Z": {
       "locationId": 1,
@@ -2232,7 +2221,7 @@
       "isBookable": true,
       "occupancyLevel": "available",
       "serviceOptionId": 1,
-      "observedAt": "2026-12-26T05:32:30.599Z"
+      "observedAt": "2026-12-26T05:47:17.378Z"
     },
     "1|2026-12-28T04:00:00.000Z": {
       "locationId": 1,
@@ -2243,7 +2232,7 @@
       "isBookable": true,
       "occupancyLevel": "available",
       "serviceOptionId": 1,
-      "observedAt": "2026-12-26T05:32:30.599Z"
+      "observedAt": "2026-12-26T05:47:17.378Z"
     },
     "1|2026-12-28T04:15:00.000Z": {
       "locationId": 1,
@@ -2254,7 +2243,7 @@
       "isBookable": true,
       "occupancyLevel": "available",
       "serviceOptionId": 1,
-      "observedAt": "2026-12-26T05:32:30.599Z"
+      "observedAt": "2026-12-26T05:47:17.378Z"
     },
     "1|2026-12-28T04:30:00.000Z": {
       "locationId": 1,
@@ -2265,7 +2254,7 @@
       "isBookable": true,
       "occupancyLevel": "available",
       "serviceOptionId": 1,
-      "observedAt": "2026-12-26T05:32:30.599Z"
+      "observedAt": "2026-12-26T05:47:17.378Z"
     },
     "1|2026-12-28T04:45:00.000Z": {
       "locationId": 1,
@@ -2276,7 +2265,7 @@
       "isBookable": true,
       "occupancyLevel": "available",
       "serviceOptionId": 1,
-      "observedAt": "2026-12-26T05:32:30.599Z"
+      "observedAt": "2026-12-26T05:47:17.378Z"
     },
     "1|2026-12-28T06:00:00.000Z": {
       "locationId": 1,
@@ -2287,7 +2276,7 @@
       "isBookable": true,
       "occupancyLevel": "available",
       "serviceOptionId": 1,
-      "observedAt": "2026-12-26T05:32:30.599Z"
+      "observedAt": "2026-12-26T05:47:17.378Z"
     },
     "1|2026-12-28T06:15:00.000Z": {
       "locationId": 1,
@@ -2298,7 +2287,7 @@
       "isBookable": true,
       "occupancyLevel": "available",
       "serviceOptionId": 1,
-      "observedAt": "2026-12-26T05:32:30.599Z"
+      "observedAt": "2026-12-26T05:47:17.378Z"
     },
     "1|2026-12-28T06:30:00.000Z": {
       "locationId": 1,
@@ -2309,7 +2298,7 @@
       "isBookable": true,
       "occupancyLevel": "available",
       "serviceOptionId": 1,
-      "observedAt": "2026-12-26T05:32:30.599Z"
+      "observedAt": "2026-12-26T05:47:17.378Z"
     },
     "1|2026-12-28T06:45:00.000Z": {
       "locationId": 1,
@@ -2320,7 +2309,7 @@
       "isBookable": true,
       "occupancyLevel": "available",
       "serviceOptionId": 1,
-      "observedAt": "2026-12-26T05:32:30.599Z"
+      "observedAt": "2026-12-26T05:47:17.378Z"
     }
   }
 }
