@@ -7,7 +7,7 @@
     "from": "2026-08-14T07:00:00.000Z",
     "to": "2027-01-31T10:00:00.000Z"
   },
-  "cachedAt": "2026-12-28T04:02:08.843Z",
+  "cachedAt": "2026-12-28T04:17:38.158Z",
   "sessions": [
     {
       "id": "navia-1-2026-08-14T07:00:00.000Z",
@@ -152134,6 +152134,23 @@
       "confidence": "low"
     },
     {
+      "id": "navia-1-2026-12-25T04:30:00.000Z",
+      "sessionName": "Bathing",
+      "startsAt": "2026-12-25T04:30:00.000Z",
+      "endsAt": "2026-12-25T06:30:00.000Z",
+      "durationMinutes": 120,
+      "capacity": 0,
+      "ticketsSold": 0,
+      "fixedTicketPrice": 80,
+      "location": "Byron Bay",
+      "inPerson": true,
+      "utilisationKnown": false,
+      "capacitySource": "unknown",
+      "soldSource": "unknown",
+      "measure": "seats",
+      "confidence": "low"
+    },
+    {
       "id": "navia-1-2026-12-25T06:00:00.000Z",
       "sessionName": "Bathing",
       "startsAt": "2026-12-25T06:00:00.000Z",
@@ -152502,7 +152519,7 @@
       "endsAt": "2026-12-29T00:00:00.000Z",
       "durationMinutes": 120,
       "capacity": 16,
-      "ticketsSold": 10,
+      "ticketsSold": 12,
       "fixedTicketPrice": 80,
       "location": "Byron Bay",
       "inPerson": true,
