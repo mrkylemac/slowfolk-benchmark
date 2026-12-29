@@ -20,7 +20,7 @@ export const API_CONFIG = {
 } as const;
 
 // Platform types for venue identification
-export type Platform = 'momence' | 'glofox' | 'marianatek' | 'trybe' | 'portal' | 'xtraclubs' | 'acuity' | 'hapana' | 'bsport' | 'punchpass' | 'navia';
+export type Platform = 'momence' | 'glofox' | 'marianatek' | 'trybe' | 'portal' | 'xtraclubs' | 'acuity' | 'hapana' | 'bsport' | 'punchpass' | 'navia' | 'aun';
 
 export interface VenuePricingPack {
   /** Visits included in the pack. */
@@ -313,7 +313,37 @@ export const VENUES: VenueConfig[] = [
       note: '',
     },
   },
+  {
+    // Bespoke booking site, previously on Mindbody. See src/lib/aunClient.ts.
+    id: 'aun', name: 'AUN Bathhouse', platform: 'aun', location: 'North Melbourne', timezone: 'Australia/Melbourne',
+    // Read from aunbathhouse.com.au/passes on 2026-12-29. The $3,700 Founder
+    // Pass is a prepaid year rather than a pack, so it sits with memberships.
+    pricing: {
+      tiers: [
+        { label: 'Social or Peaceful Session', casualRate: 46.5, pack5PerVisit: 39.8, pack10PerVisit: 37.5, packs: [{ size: 5, perVisit: 39.8, total: 199 }, { size: 10, perVisit: 37.5, total: 375 }] },
+      ],
+      memberships: [
+        { label: 'Membership Pass', price: '$59 / month', description: 'One free session per month and 15% off further sessions. 3-month minimum' },
+        { label: 'Founder Pass', price: '$3,700 / year', description: 'One year of access, no booking needed' },
+      ],
+      note: 'A new 70-minute session starts every 30 minutes, so two or three overlap and sessions per day counts start times. Founder Pass holders can enter without a booking, so real attendance can be higher than the bookings shown. Revenue is modelled on the $46.50 casual rate and does not account for packs or memberships.',
+    },
+  },
 ];
+
+export interface AunConfig {
+  baseUrl: string;
+  name: string;
+  location: string;
+  timezone: string;
+}
+
+export const AUN_CONFIG: AunConfig = {
+  baseUrl: 'https://aunbathhouse.com.au/api',
+  name: 'AUN Bathhouse',
+  location: 'North Melbourne',
+  timezone: 'Australia/Melbourne',
+};
 
 // Glofox configuration
 export const GLOFOX_CONFIG = {

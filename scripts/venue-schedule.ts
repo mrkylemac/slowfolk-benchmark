@@ -23,7 +23,7 @@ import type { CachedVenueEntry } from '../src/lib/venueCache';
 const VENUES_DIR = path.join(process.cwd(), 'src', 'data', 'venues');
 
 /** Platforms whose sessions vanish, so a missed poll is permanent data loss. */
-const POLLED = new Set(['acuity', 'trybe', 'punchpass', 'navia']);
+const POLLED = new Set(['acuity', 'trybe', 'punchpass', 'navia', 'aun']);
 
 /** The machine running the poller. Every polled venue is AEST/AEDT already. */
 const HOST_TZ = 'Australia/Melbourne';
