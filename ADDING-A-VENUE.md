@@ -192,6 +192,51 @@ In `ReportSections.tsx`, the `SnapshotSection` accepts a `platform` prop and ren
 - Entries expire individually, so an entry ledger (`{hostId}-navia-ledger.json`) preserves pre-start readings; without it a mid-block poll can't rebuild a complete sitting
 - Empty days are normal (Byron closes for a week from 2026-08-31)
 
+### AUN (bespoke, previously Mindbody)
+- Public API, no auth: `GET https://aunbathhouse.com.au/api/sessions` returns every upcoming session in one array
+- `capacity` and `bookedCount` are both published; sold-out sessions stay in the feed
+- **Future sessions only**, and date parameters are ignored
+- `date` / `startTime` are Melbourne wall clock with no offset
+- 70-minute sessions start every 30 minutes, so `capacity` is places per start time, not the room
+- Founder Pass holders can enter without a booking, so attendance can exceed `bookedCount`
+
+### Mindbody (not built, no current venue needs it)
+
+First confirm that the venue still books through Mindbody. AUN's bundle mentions
+Mindbody 22 times, but only for carrying old passes over to its own system.
+
+Three routes, in the order to try them:
+
+| Route | Capacity | Booked | Needs |
+|---|---|---|---|
+| Schedules V2 widget page | `capacity` | `numberRegistered` | a widget ID from the venue's site |
+| Public API v6, classes | `MaxCapacity` | `TotalBooked` | a developer account, and the owner's activation of it |
+| Marketplace search | `class_time_capacity` | capacity minus `class_time_openings` | nothing, but coverage is incomplete |
+
+**The widget page is simpler than `BOOKING-PLATFORM-RESEARCH.md` §2.5 describes.**
+On 2026-12-29 a plain anonymous `GET` of
+`https://go.mindbodyonline.com/book/widgets/schedules/view/{widgetId}/schedule`
+(Melt, `965791273cf`) had 263 sessions in the HTML itself, each with `capacity`
+and `numberRegistered`, covering about six days ahead. For a poller that only
+needs the next few days, the server action in §2.5 is not required. The request
+was made from a browser on that page, so confirm it from a GitHub runner before
+building on it.
+
+How it would fit here:
+
+1. `mindbodyClient.ts`, with a `MINDBODY_CONFIG` keyed by host ID like
+   `ACUITY_CONFIG`: `{ widgetId, name, location, timezone, price }`.
+2. Unescape the Next.js payload and read the session objects. `location` can be a
+   reference string such as `"$3"`; do not treat it as an object.
+3. Map `capacity`, `numberRegistered` and `startDateTime`, which carries a `Z`.
+   Take the price from config, because no public Mindbody surface publishes one.
+4. Poll every 15 minutes and merge as Acuity does. Assume past sessions are lost.
+5. Throw when no `numberRegistered` is found. The payload is internal to
+   Mindbody and can change, so an empty result must fail the poll.
+
+Venues that sell sauna as Mindbody *appointments* do not fit: appointments have
+no seat count (§2.5 lists three).
+
 ### Zenoti (paused)
 - Public `getTokenForV2` token works for Services, Centers, Therapists only
 - `POST /api/Catalog/Appointments/Availabletimes` → 503 "Booking slots not found" (cause unknown)

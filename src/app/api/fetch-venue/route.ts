@@ -1,7 +1,7 @@
 import { NextRequest, NextResponse } from 'next/server';
 import fs from 'node:fs';
 import path from 'node:path';
-import { getGlofoxConfig, getMarianaTekConfig, TRYBE_CONFIG, PORTAL_CONFIG, XTRA_CLUBS_CONFIG, getAcuityConfig, HAPANA_CONFIG, getBsportConfig, getPunchpassConfig, NAVIA_CONFIG } from '@/config/api';
+import { getGlofoxConfig, getMarianaTekConfig, TRYBE_CONFIG, PORTAL_CONFIG, XTRA_CLUBS_CONFIG, getAcuityConfig, HAPANA_CONFIG, getBsportConfig, getPunchpassConfig, NAVIA_CONFIG, AUN_CONFIG } from '@/config/api';
 import { fetchPortalSessions } from '@/lib/portalClient';
 import { fetchMarianaTekSessions } from '@/lib/marianatekClient';
 import { fetchXtraClubsSessions } from '@/lib/xtraClient';
@@ -10,6 +10,7 @@ import { fetchAllHapanaSessions } from '@/lib/hapanaClient';
 import { fetchAllBsportSessions } from '@/lib/bsportClient';
 import { fetchAllPunchpassSessions } from '@/lib/punchpassClient';
 import { fetchAllNaviaSessions } from '@/lib/naviaClient';
+import { fetchAllAunSessions } from '@/lib/aunClient';
 import { mergeWithCachedPast } from '@/lib/utils';
 import type { CachedVenueEntry } from '@/lib/venueCache';
 import type { MomenceSession } from '@/types/momence';
@@ -408,6 +409,9 @@ export async function POST(request: NextRequest): Promise<NextResponse | Respons
         // downgrades.
         sessions = await fetchAllNaviaSessions(NAVIA_CONFIG, existingSessions, { onProgress });
         venueName = NAVIA_CONFIG.name;
+      } else if (platform === 'aun' && hostId === 'aun') {
+        sessions = await fetchAllAunSessions(AUN_CONFIG, existingSessions, onProgress);
+        venueName = AUN_CONFIG.name;
       } else if (platform === 'bsport') {
         const cfg = getBsportConfig(hostId);
         sessions = await fetchAllBsportSessions(

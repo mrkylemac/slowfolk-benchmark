@@ -47,6 +47,7 @@ jobs:
       punchpass-deep: ${{ steps.check.outputs.punchpass_deep }}
       poll-navia: ${{ steps.check.outputs.navia }}
       navia-deep: ${{ steps.check.outputs.navia_deep }}
+      poll-aun: ${{ steps.check.outputs.aun }}
     steps:
       - id: check
         run: |
@@ -135,12 +136,23 @@ jobs:
             echo "  Navia daily deep refresh window — will walk the full forward horizon"
           fi
 
+          # AUN Bathhouse (North Melbourne). Upcoming sessions only, one starting
+          # every 30 min from 07:00 to 21:00, so the gate is the trading window,
+          # opening 35 min early.
+          #   06:25 = 385     21:00 = 1260
+          AUN=false
+          if [ $NOW -ge 385 ] && [ $NOW -le 1260 ]; then
+            AUN=true
+            echo "  AUN within operating window, will poll"
+          fi
+
+          echo "aun=$AUN" >> "$GITHUB_OUTPUT"
           echo "navia=$NAVIA" >> "$GITHUB_OUTPUT"
           echo "navia_deep=$NAVIA_DEEP" >> "$GITHUB_OUTPUT"
           echo "acuity=$ACUITY" >> "$GITHUB_OUTPUT"
           echo "punchpass=$PUNCHPASS" >> "$GITHUB_OUTPUT"
           echo "punchpass_deep=$PUNCHPASS_DEEP" >> "$GITHUB_OUTPUT"
-          echo "Result — Acuity: $ACUITY, Punchpass: $PUNCHPASS (deep: $PUNCHPASS_DEEP), Navia: $NAVIA (deep: $NAVIA_DEEP)"
+          echo "Result — Acuity: $ACUITY, Punchpass: $PUNCHPASS (deep: $PUNCHPASS_DEEP), Navia: $NAVIA (deep: $NAVIA_DEEP), AUN: $AUN"
 
   poll:
     needs: gate
@@ -148,6 +160,7 @@ jobs:
       needs.gate.outputs.poll-acuity == 'true' ||
       needs.gate.outputs.poll-punchpass == 'true' ||
       needs.gate.outputs.poll-navia == 'true' ||
+      needs.gate.outputs.poll-aun == 'true' ||
       inputs.force
     runs-on: ubuntu-latest
     steps:
@@ -185,6 +198,15 @@ jobs:
         if: needs.gate.outputs.poll-navia == 'true' || inputs.force
         run: yarn poll:navia ${{ (needs.gate.outputs.navia-deep == 'true' || inputs.force) && '--deep' || '' }}
 
+      # A bespoke site that can change without notice. A failure here must not
+      # stop the other venues' readings from being committed, so it is reported
+      # by the last step instead.
+      - name: Poll AUN Bathhouse
+        id: aun
+        if: needs.gate.outputs.poll-aun == 'true' || inputs.force
+        continue-on-error: true
+        run: yarn poll:aun
+
       - name: Commit updated cache files
         run: |
           git config user.name "github-actions[bot]"
@@ -193,12 +215,15 @@ jobs:
           git add src/data/venues/bmsauna-punchpass.json src/data/venues/bmsauna-punchpass-oracle.json
           git add src/data/venues/navia-navia.json src/data/venues/navia-navia-ledger.json
           git add src/data/venues/navia-navia-windows.json src/data/venues/navia-windows-ledger-*.json
+          if [ -f src/data/venues/aun-aun.json ]; then
+            git add src/data/venues/aun-aun.json
+          fi
           if git diff --staged --quiet; then
             echo "No changes to commit"
             exit 0
           fi
           TIMESTAMP=$(date -u +"%Y-%m-%d %H:%M UTC")
-          git commit -m "chore: poll Acuity + Punchpass + Navia session data ($TIMESTAMP) [skip ci]"
+          git commit -m "chore: poll Acuity + Punchpass + Navia + AUN session data ($TIMESTAMP) [skip ci]"
           # Rebase against any commits that landed during the run (e.g. token
           # refresh workflow) so the push doesn't lose to a race condition.
           for attempt in 1 2 3; do
@@ -209,4 +234,10 @@ jobs:
             git pull --rebase origin main
           done
           echo "Push failed after 3 attempts" >&2
+          exit 1
+
+      - name: Report a failed AUN poll
+        if: steps.aun.outcome == 'failure'
+        run: |
+          echo "::error::AUN poll failed. Its past sessions cannot be read again, so check src/lib/aunClient.ts against the live feed."
           exit 1
