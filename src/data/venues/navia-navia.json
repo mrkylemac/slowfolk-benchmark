@@ -7,7 +7,7 @@
     "from": "2026-08-14T07:00:00.000Z",
     "to": "2027-02-03T10:00:00.000Z"
   },
-  "cachedAt": "2026-12-30T22:32:24.924Z",
+  "cachedAt": "2026-12-30T22:47:22.203Z",
   "sessions": [
     {
       "id": "navia-1-2026-08-14T07:00:00.000Z",
@@ -153662,7 +153662,7 @@
       "endsAt": "2026-12-31T02:00:00.000Z",
       "durationMinutes": 120,
       "capacity": 16,
-      "ticketsSold": 12,
+      "ticketsSold": 14,
       "fixedTicketPrice": 80,
       "location": "Byron Bay",
       "inPerson": true,
@@ -153877,7 +153877,7 @@
       "endsAt": "2027-01-01T22:00:00.000Z",
       "durationMinutes": 60,
       "capacity": 32,
-      "ticketsSold": 7,
+      "ticketsSold": 5,
       "fixedTicketPrice": 0,
       "location": "Prahran",
       "inPerson": true,
@@ -153957,7 +153957,7 @@
       "endsAt": "2027-01-02T01:00:00.000Z",
       "durationMinutes": 60,
       "capacity": 32,
-      "ticketsSold": 4,
+      "ticketsSold": 6,
       "fixedTicketPrice": 0,
       "location": "Prahran",
       "inPerson": true,
