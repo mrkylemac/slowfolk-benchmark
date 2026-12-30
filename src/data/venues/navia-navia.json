@@ -7,7 +7,7 @@
     "from": "2026-08-14T07:00:00.000Z",
     "to": "2027-02-02T10:00:00.000Z"
   },
-  "cachedAt": "2026-12-30T03:32:14.436Z",
+  "cachedAt": "2026-12-30T03:47:24.219Z",
   "sessions": [
     {
       "id": "navia-1-2026-08-14T07:00:00.000Z",
@@ -153343,7 +153343,7 @@
       "endsAt": "2026-12-30T06:00:00.000Z",
       "durationMinutes": 120,
       "capacity": 14,
-      "ticketsSold": 13,
+      "ticketsSold": 14,
       "fixedTicketPrice": 80,
       "location": "Byron Bay",
       "inPerson": true,
@@ -153358,7 +153358,7 @@
       "startsAt": "2026-12-30T06:00:00.000Z",
       "endsAt": "2026-12-30T08:00:00.000Z",
       "durationMinutes": 120,
-      "capacity": 16,
+      "capacity": 15,
       "ticketsSold": 14,
       "fixedTicketPrice": 80,
       "location": "Byron Bay",
