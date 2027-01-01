@@ -7,7 +7,7 @@
     "from": "2026-12-29T20:00:00.000Z",
     "to": "2027-02-01T10:00:00.000Z"
   },
-  "cachedAt": "2027-01-01T00:32:22.924Z",
+  "cachedAt": "2027-01-01T00:47:12.257Z",
   "sessions": [
     {
       "id": "790bfcfb-fe0f-4a9a-a93b-184ab953087e",
@@ -781,7 +781,7 @@
       "endsAt": "2027-01-01T23:40:00.000Z",
       "durationMinutes": 70,
       "capacity": 10,
-      "ticketsSold": 5,
+      "ticketsSold": 7,
       "fixedTicketPrice": 46.5,
       "location": "North Melbourne",
       "inPerson": true,
@@ -1141,7 +1141,7 @@
       "endsAt": "2027-01-03T00:10:00.000Z",
       "durationMinutes": 70,
       "capacity": 12,
-      "ticketsSold": 6,
+      "ticketsSold": 8,
       "fixedTicketPrice": 46.5,
       "location": "North Melbourne",
       "inPerson": true,
