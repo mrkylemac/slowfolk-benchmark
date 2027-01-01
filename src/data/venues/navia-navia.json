@@ -7,7 +7,7 @@
     "from": "2026-08-14T07:00:00.000Z",
     "to": "2027-02-04T10:00:00.000Z"
   },
-  "cachedAt": "2027-01-01T07:17:15.304Z",
+  "cachedAt": "2027-01-01T07:32:02.829Z",
   "sessions": [
     {
       "id": "navia-1-2026-08-14T07:00:00.000Z",
@@ -154320,7 +154320,7 @@
       "endsAt": "2027-01-01T21:00:00.000Z",
       "durationMinutes": 60,
       "capacity": 32,
-      "ticketsSold": 3,
+      "ticketsSold": 4,
       "fixedTicketPrice": 0,
       "location": "Prahran",
       "inPerson": true,
@@ -154614,15 +154614,16 @@
       "startsAt": "2027-01-02T08:00:00.000Z",
       "endsAt": "2027-01-02T09:00:00.000Z",
       "durationMinutes": 60,
-      "capacity": 32,
-      "ticketsSold": 13,
+      "capacity": 0,
+      "ticketsSold": 0,
       "fixedTicketPrice": 0,
       "location": "Prahran",
       "inPerson": true,
-      "capacitySource": "derived-grid",
-      "soldSource": "derived-grid",
+      "utilisationKnown": false,
+      "capacitySource": "unknown",
+      "soldSource": "unknown",
       "measure": "seats",
-      "confidence": "medium"
+      "confidence": "low"
     },
     {
       "id": "navia-2-2027-01-02T09:00:00.000Z",
@@ -154630,15 +154631,16 @@
       "startsAt": "2027-01-02T09:00:00.000Z",
       "endsAt": "2027-01-02T10:00:00.000Z",
       "durationMinutes": 60,
-      "capacity": 32,
-      "ticketsSold": 1,
+      "capacity": 0,
+      "ticketsSold": 0,
       "fixedTicketPrice": 0,
       "location": "Prahran",
       "inPerson": true,
-      "capacitySource": "derived-grid",
-      "soldSource": "derived-grid",
+      "utilisationKnown": false,
+      "capacitySource": "unknown",
+      "soldSource": "unknown",
       "measure": "seats",
-      "confidence": "medium"
+      "confidence": "low"
     },
     {
       "id": "navia-2-2027-01-02T10:00:00.000Z",
@@ -154872,16 +154874,15 @@
       "startsAt": "2027-01-03T04:00:00.000Z",
       "endsAt": "2027-01-03T05:00:00.000Z",
       "durationMinutes": 60,
-      "capacity": 0,
-      "ticketsSold": 0,
+      "capacity": 32,
+      "ticketsSold": 8,
       "fixedTicketPrice": 0,
       "location": "Prahran",
       "inPerson": true,
-      "utilisationKnown": false,
-      "capacitySource": "unknown",
-      "soldSource": "unknown",
+      "capacitySource": "derived-grid",
+      "soldSource": "derived-grid",
       "measure": "seats",
-      "confidence": "low"
+      "confidence": "medium"
     },
     {
       "id": "navia-2-2027-01-03T05:00:00.000Z",
@@ -154889,16 +154890,15 @@
       "startsAt": "2027-01-03T05:00:00.000Z",
       "endsAt": "2027-01-03T06:00:00.000Z",
       "durationMinutes": 60,
-      "capacity": 0,
-      "ticketsSold": 0,
+      "capacity": 32,
+      "ticketsSold": 9,
       "fixedTicketPrice": 0,
       "location": "Prahran",
       "inPerson": true,
-      "utilisationKnown": false,
-      "capacitySource": "unknown",
-      "soldSource": "unknown",
+      "capacitySource": "derived-grid",
+      "soldSource": "derived-grid",
       "measure": "seats",
-      "confidence": "low"
+      "confidence": "medium"
     },
     {
       "id": "navia-1-2027-01-03T06:00:00.000Z",
